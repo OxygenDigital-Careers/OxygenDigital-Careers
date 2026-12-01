@@ -1,6 +1,28 @@
-# Hi, we're Oxygen Digital 👋
+# Oxygen Digital – Specialist AI & Data Recruitment 👋
 
-We're a specialist tech recruitment team. We connect senior engineers with product companies that are building something new.
+**We've been recruiting specialist AI and Data talent since 2017.** We connect growing organisations with the AI and Data specialists who build for production, not just proof of concept.
+
+## 🧠 What we recruit for
+
+- **Applied ML and data science**
+- **MLOps and platform engineering**
+- **Data engineering**
+- **LLM and GenAI specialists:** LLM pipelines, RAG and AI platform teams
+- **AI product and delivery roles**
+- **AI leadership:** Heads of AI/ML, Principal and Staff Engineers, AI product and platform leaders
+- **Engineering roles for AI-driven and data-heavy products**
+
+**Who we work with:** AI product companies, enterprise and industrial AI teams, and AI and Data consultancies.
+
+**Where we hire:** across European and US markets.
+
+## 🤝 How we hire
+
+- **Retained Search:** senior, leadership and mission-critical hires
+- **Permanent:** single hires or multi-role team builds
+- **Contract and Freelance:** day-rate, fixed-term or rolling contracts
+
+We screen for real capability, not keywords, and we focus on fewer, better-matched candidates.
 
 ## 🔍 Open roles
 
@@ -8,12 +30,8 @@ We're a specialist tech recruitment team. We connect senior engineers with produ
 |---|---|---|
 | [Lead Integration Engineer – New Product](https://github.com/OxygenDigital-Careers/jobs/blob/main/lead-integration-engineer.md) | Remote (UK) | £75k–£80k |
 
-## 🤝 How we work
-
-- **Honest briefs.** We tell you what the role actually is, including the tech stack, the team and the salary.
-- **Short processes.** We push our clients for fast, light interviews.
-- **No spam.** We'll only contact you about roles that fit your experience.
+See all roles on [GitHub](https://github.com/OxygenDigital-Careers/jobs) or on [our website](https://www.oxygendigital.ai/candidates/vacancies).
 
 ## 📬 Get in touch
 
-Interested, or know someone who might be? Message us on [LinkedIn](https://www.linkedin.com/company/oxygendigital) or email **candice.thomson@oxygendigital.ai**.
+🌐 [oxygendigital.ai](https://www.oxygendigital.ai) · 💬 [LinkedIn](https://www.linkedin.com/company/oxygendigital) · ✉️ candice.thomson@oxygendigital.ai

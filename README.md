@@ -32,6 +32,10 @@ We screen for real capability, not keywords, and we focus on fewer, better-match
 
 See all roles on [GitHub](https://github.com/OxygenDigital-Careers/jobs) or on [our website](https://www.oxygendigital.ai/candidates/vacancies).
 
+## 📊 Insights
+
+- [AI Hiring Trends – UK Tech, December 2026](https://github.com/OxygenDigital-Careers/insights/blob/main/ai-hiring-trends.md): where AI hiring demand, pay and roles are heading, with sources
+
 ## 📬 Get in touch
 
 🌐 [oxygendigital.ai](https://www.oxygendigital.ai) · 💬 [LinkedIn](https://www.linkedin.com/company/oxygendigital) · ✉️ candice.thomson@oxygendigital.ai

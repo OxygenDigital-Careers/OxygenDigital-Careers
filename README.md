@@ -16,4 +16,4 @@ We're a specialist tech recruitment team. We connect senior engineers with produ
 
 ## 📬 Get in touch
 
-Interested, or know someone who might be? Message us on [LinkedIn](https://www.linkedin.com/company/oxygendigital) or email **candice.thomson@oxygendigital.com**.
+Interested, or know someone who might be? Message us on [LinkedIn](https://www.linkedin.com/company/oxygendigital) or email **candice.thomson@oxygendigital.ai**.
